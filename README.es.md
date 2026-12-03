@@ -1,6 +1,6 @@
 # Claude y Gemini juntos
 
-[![Claude y Gemini juntos](guia/assets/banner-es.jpg)](https://inematds.github.io/claude-gemini/guia/es/)
+[![Claude y Gemini juntos](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-claude-gemini/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ Quieres lo mejor de cada IA sin tener que elegir solo una. Este kit gratuito mue
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso): **https://inematds.github.io/claude-gemini/guia/es/**
+Guía completa (landing + paso a paso): **https://linnoff88-dev.github.io/arckhe-claude-gemini/guia/es/**
 
 🎬 Vídeo: https://www.youtube.com/watch?v=1HZvfbbuSEg
 
@@ -19,7 +19,7 @@ Guía completa (landing + paso a paso): **https://inematds.github.io/claude-gemi
 Abre Claude Code (o Antigravity) en tu proyecto y pega:
 
 ```text
-Lee el repositorio https://github.com/inematds/claude-gemini (el README y los resultados de las pruebas). Después verifica si tengo las dos suscripciones: Claude con Claude Code y una cuenta de Google con Gemini 4 Neon en Antigravity. Si falta alguna, dime qué falta, sin instalar nada. Mira mi proyecto y explícame, en lenguaje sencillo, cuál de las 8 formas de usar Claude y Gemini juntos le sirve, con un ejemplo de una tarea mía y lo que haría cada modelo. No cambies, instales ni ejecutes nada antes de que te dé el sí. Con mi sí, empieza por una sola forma, en una copia, y muéstrame la prueba de cada paso.
+Lee el repositorio https://github.com/linnoff88-dev/arckhe-claude-gemini (el README y los resultados de las pruebas). Después verifica si tengo las dos suscripciones: Claude con Claude Code y una cuenta de Google con Gemini 4 Neon en Antigravity. Si falta alguna, dime qué falta, sin instalar nada. Mira mi proyecto y explícame, en lenguaje sencillo, cuál de las 8 formas de usar Claude y Gemini juntos le sirve, con un ejemplo de una tarea mía y lo que haría cada modelo. No cambies, instales ni ejecutes nada antes de que te dé el sí. Con mi sí, empieza por una sola forma, en una copia, y muéstrame la prueba de cada paso.
 ```
 
 ## Lo que se midió (27/11/2026)
@@ -48,7 +48,7 @@ La idea de las 8 formas viene del video de Mark Kashef, *8 Ways to Use Claude an
 
 ### Ejecutar
 ```bash
-git clone https://github.com/inematds/claude-gemini && cd claude-gemini
+git clone https://github.com/linnoff88-dev/arckhe-claude-gemini && cd claude-gemini
 python3 cg.py opinioes    # 8 llamadas, ~3 min
 python3 cg.py planeja     # ~4 min
 python3 cg.py conserto    # ~3 min

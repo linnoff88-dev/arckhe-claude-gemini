@@ -1,6 +1,6 @@
 # Claude and Gemini together
 
-[![Claude and Gemini together](guia/assets/banner-en.jpg)](https://inematds.github.io/claude-gemini/guia/en/)
+[![Claude and Gemini together](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-claude-gemini/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,7 +10,7 @@ You want the best of each AI without having to pick just one. This free kit show
 
 ## 📖 User guide
 
-Full guide (landing page + step by step): **https://inematds.github.io/claude-gemini/guia/en/**
+Full guide (landing page + step by step): **https://linnoff88-dev.github.io/arckhe-claude-gemini/guia/en/**
 
 🎬 Vídeo: https://www.youtube.com/watch?v=1HZvfbbuSEg
 
@@ -19,7 +19,7 @@ Full guide (landing page + step by step): **https://inematds.github.io/claude-ge
 Open Claude Code (or Antigravity) in your project and paste:
 
 ```text
-Read the repository https://github.com/inematds/claude-gemini (the README and the test results). Then check whether I have both subscriptions: Claude with Claude Code, and a Google account with Gemini 4 Neon in Antigravity. If either one is missing, tell me what is missing, without installing anything. Look at my project and explain to me, in plain language, which of the 8 ways of using Claude and Gemini together suits it, with an example of a task of mine and what each model would do. Do not change, install or run anything before I say yes. Once I say yes, start with just one way, on a copy, and show me the proof of each step.
+Read the repository https://github.com/linnoff88-dev/arckhe-claude-gemini (the README and the test results). Then check whether I have both subscriptions: Claude with Claude Code, and a Google account with Gemini 4 Neon in Antigravity. If either one is missing, tell me what is missing, without installing anything. Look at my project and explain to me, in plain language, which of the 8 ways of using Claude and Gemini together suits it, with an example of a task of mine and what each model would do. Do not change, install or run anything before I say yes. Once I say yes, start with just one way, on a copy, and show me the proof of each step.
 ```
 
 ## What was measured (27/11/2026)
@@ -48,7 +48,7 @@ The idea of the 8 ways comes from Mark Kashef's video, *8 Ways to Use Claude and
 
 ### Run
 ```bash
-git clone https://github.com/inematds/claude-gemini && cd claude-gemini
+git clone https://github.com/linnoff88-dev/arckhe-claude-gemini && cd claude-gemini
 python3 cg.py opinioes    # 8 chamadas, ~3 min
 python3 cg.py planeja     # ~4 min
 python3 cg.py conserto    # ~3 min
