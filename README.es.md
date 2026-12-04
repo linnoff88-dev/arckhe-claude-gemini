@@ -1,6 +1,6 @@
 # Claude y Gemini juntos
 
-[![Claude y Gemini juntos](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-claude-gemini/guia/es/)
+[![Claude y Gemini juntos](https://linnoff88-dev.github.io/arckhe-claude-gemini/guia/)](https://linnoff88-dev.github.io/arckhe-claude-gemini/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
